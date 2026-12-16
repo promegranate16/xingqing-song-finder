@@ -1,1 +1,1 @@
-Update interface labels
+Update interface label
