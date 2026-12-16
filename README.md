@@ -1,2 +1,1 @@
-Website deployment refresh
-Update Chinese interface labels.
+Update interface labels
